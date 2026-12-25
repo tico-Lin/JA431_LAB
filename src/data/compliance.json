@@ -1,0 +1,168 @@
+{
+  "englishLegalNotice": "*Legal, contracting, and tax terms are governed exclusively by the Traditional Chinese version.*",
+  "dmFileName": "JA431_Collaboration_DM_A4.pdf",
+  "qrTargetUrl": "https://tico-lin.github.io/JA431_LAB/#/collaborate?utm_source=dm&utm_medium=pdf",
+  "contactEmail": "hsu0625@pu.edu.tw",
+  "contactPhone": "(04) 2632-8001 分機 15205",
+  "officeHoursZh": "週一 10:00–12:00 / 週三 10:00–12:00",
+  "officeHoursEn": "Mon 10:00–12:00 / Wed 10:00–12:00",
+  "pricingPolicyZh": "不公告單價，一律經靜宜大學研究發展處審查專案報價。",
+  "piDirectFactZh": "PI 親自對接實驗設計與數據判讀，減少層層轉包。",
+  "piDirectFactEn": "Direct PI involvement in experimental design and data interpretation, minimizing multi-layer handoffs.",
+  "nstcScheduleZh": "依國科會年度徵件時程滾動受理（通常為每年冬／夏季梯次）",
+  "externalFacilityFootnoteZh": "註：外部國家同步輻射研究中心（NSRRC）或國科會貴重儀器中心資源僅限正式核定之研究計畫申請使用；依國科會 87 臺會企字第 042191 號函，其檢測結果嚴禁作為商業廣告或法律訴訟用途。",
+  "externalFacilityFootnoteEn": "Note: External NSRRC or NSTC core facilities are accessible strictly under formally approved research projects. Per NSTC Directive No. 87-042191, results may not be used for commercial advertising or legal litigation.",
+  "scopeTable": [
+    {
+      "inScopeZh": "漿料／微結構／電化學耦合初篩",
+      "inScopeEn": "Slurry / microstructure / electrochemistry coupled screening",
+      "inDetailZh": "協助早期探索階段釐清分散狀態、塗佈乾燥微結構與基礎電化學響應（CV／GCD／EIS）之關聯。",
+      "outOfScopeZh": "TAF（ISO/IEC 17025）認證報告",
+      "outOfScopeEn": "ISO/IEC 17025 (TAF) accredited test reports",
+      "outDetailZh": "本實驗室與系所均未具認證資格，所產出數據與報告不具第三方公證效力。"
+    },
+    {
+      "inScopeZh": "複合材料相結構與熱行為診斷",
+      "inScopeEn": "Composite phase structure and thermal behavior diagnosis",
+      "inDetailZh": "透過常規粉末 XRD、Raman、FTIR 與 TGA／DSC 交叉比對晶相演化、官能基變化與熱穩定性。",
+      "outOfScopeZh": "急件 QC 代測",
+      "outOfScopeEn": "Rush QC routine testing",
+      "outDetailZh": "不受理產線例行品管抽驗、規格允收判定或保證交期之量產代測案件。"
+    },
+    {
+      "inScopeZh": "失效電化學機理推導",
+      "inScopeEn": "Electrochemical failure mechanism analysis",
+      "inDetailZh": "結合循環前後電化學阻抗譜、低真空 SEM 形貌與結構表徵，推導容量衰減與極化阻抗增加之可能根因。",
+      "outOfScopeZh": "獨立數據擬合代工",
+      "outOfScopeEn": "Standalone curve-fitting services on raw data",
+      "outDetailZh": "不受理僅交付外部原始數據之等效電路擬合、圖譜去卷積或代寫報告業務。"
+    }
+  ],
+  "collaborationPaths": [
+    {
+      "id": "pu-contract",
+      "titleZh": "靜宜大學校方委託專案",
+      "subtitleZh": "適合早期探索型材料診斷、小規模跨表徵初篩與失效機理釐清",
+      "itemsZh": [
+        "不公告單價，一律經靜宜大學研究發展處審查專案報價。",
+        "由靜宜大學與合作單位正式簽約用印，依法提列行政管理費（原則不低於計畫總經費 15%）。",
+        "單純委託檢測或分析服務屬銷售勞務，報價均標示未稅，須依法外加 5% 營業稅。"
+      ]
+    },
+    {
+      "id": "nstc-industry",
+      "titleZh": "國科會一般型產學合作研究計畫",
+      "subtitleZh": "適合具年度研發深度、共同開發電極材料與系統性機理驗證之長期合作",
+      "itemsZh": [
+        "依國科會年度徵件時程滾動受理（通常為每年冬／夏季梯次）。",
+        "企業配合款 ≥ 年度總經費 25% 且 ≥ 新台幣 25 萬元，設備折抵上限 60%。",
+        "併列《產業創新條例》第 10 條研發投抵（當年度 15% 或 3 年每年 10%，施行至 2029 年）與先期技術移轉授權金（≥15%）免徵營業稅法定要件及免責聲明。"
+      ]
+    }
+  ],
+  "contractSteps": [
+    {
+      "step": "01",
+      "titleZh": "技術初談",
+      "descZh": "透過結構化洽詢信件對接 PI，確認問題定義、樣品型態與是否在受理邊界內。"
+    },
+    {
+      "step": "02",
+      "titleZh": "靜宜研發處審查報價",
+      "descZh": "依實測工項、跨表徵範圍與行政管理費規定提報，由靜宜大學研究發展處審查正式報價。"
+    },
+    {
+      "step": "03",
+      "titleZh": "校方用印簽約",
+      "descZh": "確認合約條款、保密範圍與智財權歸屬後，由靜宜大學與合作單位完成正式用印簽約。"
+    },
+    {
+      "step": "04",
+      "titleZh": "執行與結案報告",
+      "descZh": "依核定測試矩陣執行分析，由 PI 親自判讀並交付整合跨表徵證據之研發診斷結案報告。"
+    }
+  ],
+  "complianceClauses": [
+    {
+      "id": "pu-contract-overhead",
+      "number": 1,
+      "title": "校方簽約與管理費規範",
+      "body": "依據《靜宜大學產學合作計畫處理要點》（2025-06-11 修正）第 10、13、19 條，本校教師嚴禁私自承接外部委託計畫；所有產學合作與委託分析案一律由靜宜大學與合作單位正式簽約，並依法提列行政管理費（原則不低於計畫總經費 15%）。"
+    },
+    {
+      "id": "vat-rule",
+      "number": 2,
+      "title": "營業稅規定",
+      "body": "依據財政部台財稅字第 10804666690 號令，單純委託檢測或分析服務屬銷售勞務，須依法外加 5% 營業稅（報價均標示未稅）。"
+    },
+    {
+      "id": "non-taf-statement",
+      "number": 3,
+      "title": "非認證實驗室聲明",
+      "body": "本實驗室與系所設備均未具 ISO/IEC 17025（TAF）認證資格，所產出數據與分析報告僅供研發參考，不具第三方公證效力；亦不受理僅交付原始數據之獨立曲線擬合代工。"
+    },
+    {
+      "id": "core-facility-restriction",
+      "number": 4,
+      "title": "核心設施與同步輻射限制",
+      "body": "若專案經正式核定需申請國科會貴重儀器中心或國家同步輻射研究中心（NSRRC）資源，依據國科會 87 臺會企字第 042191 號函，其檢測結果嚴禁作為商業廣告或法律訴訟用途。"
+    },
+    {
+      "id": "tax-disclaimer",
+      "number": 5,
+      "title": "稅務優惠法定免責",
+      "body": "《產業創新條例》第 10 條研發投資抵減（當年度 15% 或 3 年每年 10%，施行至 2029 年）須符合「高度創新」審查且受當年度營所稅額 30% 上限限制；國科會產學先期技術移轉授權金（≥15%）免徵營業稅須符合不可退還且智財權尚未歸屬企業等法定要件。",
+      "emphasis": "實際適用資格以主管機關核定及貴司會計師意見為準，本頁不構成稅務或法律建議。"
+    }
+  ],
+  "diagnosticCases": [
+    {
+      "id": "case-moo3-structure",
+      "code": "CASE 01",
+      "domainZh": "儲能電極材料結構演化",
+      "domainEn": "Cathode Structural Evolution",
+      "problemZh": "多價離子儲能陰極（如層狀 MoO3 體系）於反覆嵌脫過程中出現容量快速衰減，難以判斷係源自晶格塌陷、相轉變抑或離子擴散遲滯。",
+      "problemEn": "Multivalent-ion cathodes (e.g., layered MoO3) often exhibit rapid capacity fade during cycling, making it unclear whether degradation stems from lattice collapse, phase transition, or sluggish ion diffusion.",
+      "methodZh": "結合陽離子摻雜／熱處理改質、常規 Cu 靶粉末 XRD（40 kV / 30 mA）相演化比對、Raman／FTIR 鍵結變化分析，以及 BioLogic SP-50e 之 CV／GCD／EIS 動力學測試。",
+      "methodEn": "Combine cation-doping/thermal tuning, routine Cu-target powder XRD (40 kV / 30 mA) phase comparison, Raman/FTIR bonding analysis, and BioLogic SP-50e CV/GCD/EIS kinetics measurements.",
+      "outputZh": "建立「晶體結構—電化學反應行為」因果對應矩陣，明確區分結構穩定性貢獻與動力學限制步驟，供下一輪配方收斂。",
+      "outputEn": "Deliver a structure–electrochemistry correlation matrix separating structural stability effects from kinetic bottlenecks to guide the next formulation iteration."
+    },
+    {
+      "id": "case-interfacial-impedance",
+      "code": "CASE 02",
+      "domainZh": "介面阻抗與極化診斷",
+      "domainEn": "Interfacial Impedance & Polarization",
+      "problemZh": "電極於高倍率或長循環測試後內阻急劇上升、庫倫效率波動，但單看充放電曲線無法分離歐姆阻抗、電荷轉移阻抗與介面副反應。",
+      "problemEn": "Elevated cell resistance and fluctuating Coulombic efficiency after high-rate or long-term cycling cannot be deconvolved into ohmic, charge-transfer, and side-reaction contributions from GCD curves alone.",
+      "methodZh": "使用 BioLogic SP-50e 執行多電位狀態 EIS 與 CV／GCD 交叉測試，並於拆解前後搭配 Hitachi TM4000 低真空 SEM（BSE 15 kV）觀察極片裂痕與剝離特徵。",
+      "methodEn": "Conduct multi-state EIS coupled with CV/GCD on a BioLogic SP-50e workstation, paired with post-mortem Hitachi TM4000 low-vacuum SEM (BSE 15 kV) inspection for cracking or delamination.",
+      "outputZh": "產出介面阻抗演變趨勢與微結構失效證據摘要，指出接觸不良、副反應膜增厚或活性物質粉化等優先改善目標。",
+      "outputEn": "Provide impedance evolution diagnostics alongside microstructural evidence identifying contact loss, resistive interphase growth, or particle pulverization priorities."
+    },
+    {
+      "id": "case-slurry-coupling",
+      "code": "CASE 03",
+      "domainZh": "漿料／微結構／電化學耦合初篩",
+      "domainEn": "Slurry–Microstructure–Electrochemistry Screening",
+      "problemZh": "同一批活性材料在不同混漿或乾燥條件下出現批次性能落差大，難以釐清問題發生於粉體團聚、漿料脫泡塗佈或極片殘留溶劑。",
+      "problemEn": "Identical active materials show inconsistent performance across slurry mixing and drying batches, obscuring whether root causes lie in agglomeration, degassing, coating defects, or residual solvent.",
+      "methodZh": "串聯本室脫泡機與真空烘箱標準化前處理、系內粒徑分析儀偵測團聚分佈、Hitachi TM4000 低真空 SEM 檢視極片孔隙與分散均勻度，並以 SP-50e 進行基礎 CV／EIS 比對。",
+      "methodEn": "Link degasser/vacuum-oven preparation with departmental particle size analysis, Hitachi TM4000 low-vacuum SEM dispersion checks, and baseline SP-50e CV/EIS screening.",
+      "outputZh": "輸出製程變因與電化學表現之耦合初篩對照表，協助研發團隊在放大試產前先收斂關鍵異常環節。",
+      "outputEn": "Generate a process-variable vs. electrochemical-response screening table to pinpoint anomaly drivers before pilot-scale investment."
+    },
+    {
+      "id": "case-composite-thermal",
+      "code": "CASE 04",
+      "domainZh": "複合材料相結構與熱行為診斷",
+      "domainEn": "Composite Phase & Thermal Behavior Diagnosis",
+      "problemZh": "高熵氧化物、金屬硫／氫氧化物或導電高分子複合電極經退火／鍛燒後，常面臨混相比例不明、導電碳材缺陷變化或熱裂解溫度偏離設計值。",
+      "problemEn": "After annealing or calcination, high-entropy oxides, metal sulfides/hydroxides, or conducting polymer composites frequently face ambiguous phase ratios, carbon defect shifts, or unexpected thermal decomposition.",
+      "methodZh": "整合本室高溫爐熱處理追蹤、常規 Cu 靶粉末 XRD 相鑑定、Raman（缺陷度分析）、FTIR（官能基與黏結劑殘留）及 TGA／DSC 熱失重與相變量測。",
+      "methodEn": "Combine high-temperature furnace tracking with routine Cu-target powder XRD, Raman defect analysis, FTIR functional-group checks, and TGA/DSC thermal profiling.",
+      "outputZh": "彙整熱處理溫度窗口與多表徵光譜對照報告，界定目標相穩定區間與高分子／碳材複合比例之合理範圍。",
+      "outputEn": "Compile a multi-modal thermal window report defining stable phase regions and composite ratio consistency across treatment conditions."
+    }
+  ]
+}
