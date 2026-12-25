@@ -1,92 +1,31 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-Hant">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>
-      RoboSkills | Interactive Robotic Skill Visualization & Analysis
-    </title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f172a'/%3E%3Ctext x='16' y='20' text-anchor='middle' font-family='monospace' font-size='11' font-weight='700' fill='%23ffffff'%3E431%3C/text%3E%3C/svg%3E"
+    />
+    <title>JA431 有機-無機儲能材料研究室｜靜宜大學應用化學系</title>
     <meta
       name="description"
-      content="A D3.js visualization that displays the skills available in the laboratory and helps identify potential research opportunities."
+      content="早期探索型儲能材料跨表徵根因診斷夥伴。聚焦材料結構分析與電化學機理診斷，提供靜宜大學校方委託專案與國科會一般型產學合作。"
     />
-    <meta
-      name="keywords"
-      content="robotics, skills matrix, visualization, gap analysis, d3.js, react, engineering management, skill tree, competency mapping, whats2000"
-    />
-    <meta name="author" content="whats2000" />
-    <meta name="robots" content="index, follow" />
-    <meta name="theme-color" content="#0f172a" />
-    <link rel="canonical" href="https://tico-lin.github.io/JA431_LAB/" />
-
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tico-lin.github.io/JA431_LAB/" />
-    <meta
-      property="og:title"
-      content="RoboSkills | Interactive Robotic Skill Visualization & Analysis"
-    />
+    <meta property="og:title" content="JA431 有機-無機儲能材料研究室｜靜宜大學應用化學系" />
     <meta
       property="og:description"
-      content="A D3.js visualization that displays the skills available in the laboratory and helps identify potential research opportunities."
+      content="早期探索型儲能材料跨表徵根因診斷夥伴。PI 親自對接實驗設計與數據判讀，減少層層轉包。"
     />
-    <meta
-      property="og:image"
-      content="https://tico-lin.github.io/JA431_LAB/og-image.png"
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
     />
-    <meta property="og:image:width" content="1387" />
-    <meta property="og:image:height" content="780" />
-
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta
-      property="twitter:url"
-      content="https://tico-lin.github.io/JA431_LAB/"
-    />
-    <meta
-      property="twitter:title"
-      content="RoboSkills | Interactive Robotic Skill Visualization & Analysis"
-    />
-    <meta
-      property="twitter:description"
-      content="A D3.js visualization that displays the skills available in the laboratory and helps identify potential research opportunities."
-    />
-    <meta
-      property="twitter:image"
-      content="https://tico-lin.github.io/JA431_LAB/og-image.png"
-    />
-    <script type="text/javascript">
-      // Single Page Apps for GitHub Pages
-      // MIT License
-      // https://github.com/rafgraph/spa-github-pages
-      // This script checks to see if a redirect is present in the query string,
-      // converts it back into the correct url and adds it to the
-      // browser's history using window.history.replaceState(...),
-      // which won't cause the browser to attempt to load the new url.
-      // When the single page app is loaded further down in this file,
-      // the correct url will be waiting in the browser's history for
-      // the single page app to route accordingly.
-      (function (l) {
-        if (l.search[1] === '/') {
-          var decoded = l.search
-            .slice(1)
-            .split('&')
-            .map(function (s) {
-              return s.replace(/~and~/g, '&');
-            })
-            .join('?');
-          window.history.replaceState(
-            null,
-            null,
-            l.pathname.slice(0, -1) + decoded + l.hash,
-          );
-        }
-      })(window.location);
-    </script>
   </head>
-
-  <body>
+  <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased selection:bg-blue-100 selection:text-slate-900 dark:selection:bg-cyan-900/50 dark:selection:text-cyan-100">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
