@@ -64,9 +64,11 @@ export function App() {
     const root = document.documentElement;
     if (isDark) {
       root.classList.add('dark');
+      root.style.colorScheme = 'dark';
       window.localStorage.setItem('lab-theme', 'dark');
     } else {
       root.classList.remove('dark');
+      root.style.colorScheme = 'light';
       window.localStorage.setItem('lab-theme', 'light');
     }
   }, [isDark]);

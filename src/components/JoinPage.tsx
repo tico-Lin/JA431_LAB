@@ -12,8 +12,8 @@ const SKILL_TREE = [
   {
     groupZh: '材料製備與熱處理',
     groupEn: 'Synthesis & Thermal Tuning',
-    itemsZh: ['水熱合成、共沉澱與電化學沉積', '電極漿料混練與脫泡機操作', '真空烘箱除濕與高溫爐氣氛鍛燒／退火'],
-    itemsEn: ['Hydrothermal, co-precipitation, and electrodeposition routes', 'Slurry mixing and degasser operation', 'Vacuum drying and furnace calcination / annealing'],
+    itemsZh: ['水熱合成、共沉澱與電化學沉積', '電極漿料混練與脫泡機操作', '真空烘箱除濕與高溫爐鍛燒／退火'],
+    itemsEn: ['Hydrothermal, co-precipitation, and electrodeposition routes', 'Slurry mixing and degasser operation', 'Vacuum drying and air-atmosphere furnace calcination / annealing'],
   },
   {
     groupZh: '結構與形貌表徵',
@@ -197,7 +197,7 @@ export function JoinPage({ language }: JoinPageProps) {
                   setStudentForm((prev) => ({ ...prev, nameAndDepartment: e.target.value }))
                 }
                 placeholder="例：應化二 林同學"
-                className="mt-1.5 w-full rounded-md border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 placeholder:text-slate-400 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+                className="mt-1.5 w-full rounded-md border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 placeholder:text-slate-400 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100 dark:placeholder:text-slate-400"
               />
             </div>
 
@@ -214,11 +214,26 @@ export function JoinPage({ language }: JoinPageProps) {
                 onChange={(e) =>
                   setStudentForm((prev) => ({ ...prev, programLevel: e.target.value }))
                 }
-                className="mt-1.5 w-full rounded-md border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+                className="mt-1.5 w-full rounded-md border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-100"
               >
-                <option value="大學部專題生">大學部專題生</option>
-                <option value="碩士班研究生">碩士班研究生</option>
-                <option value="先認識環境與旁聽">先認識環境與旁聽</option>
+                <option
+                  value="大學部專題生"
+                  className="bg-white text-slate-900 dark:bg-slate-800 dark:text-slate-100"
+                >
+                  大學部專題生
+                </option>
+                <option
+                  value="碩士班研究生"
+                  className="bg-white text-slate-900 dark:bg-slate-800 dark:text-slate-100"
+                >
+                  碩士班研究生
+                </option>
+                <option
+                  value="先認識環境與旁聽"
+                  className="bg-white text-slate-900 dark:bg-slate-800 dark:text-slate-100"
+                >
+                  先認識環境與旁聽
+                </option>
               </select>
             </div>
 
@@ -237,7 +252,7 @@ export function JoinPage({ language }: JoinPageProps) {
                   setStudentForm((prev) => ({ ...prev, interests: e.target.value }))
                 }
                 placeholder="例：想學習電化學工作站操作、鋁離子電池或高熵材料..."
-                className="mt-1.5 w-full rounded-md border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 placeholder:text-slate-400 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+                className="mt-1.5 w-full rounded-md border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 placeholder:text-slate-400 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100 dark:placeholder:text-slate-400"
               />
             </div>
 

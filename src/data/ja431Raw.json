@@ -14,10 +14,10 @@
       {
         "icon": "FireOutlined",
         "title": "改質",
-        "description": "透過熱處理與氣氛控制調整材料的結晶性、缺陷與表面化學。",
+        "description": "透過高溫熱處理調整材料的結晶性、缺陷與表面結構。",
         "methods": [
           "高溫退火",
-          "氣氛鍛燒"
+          "高溫鍛燒"
         ]
       },
       {
@@ -157,10 +157,10 @@
       {
         "icon": "FireOutlined",
         "title": "Material Tuning",
-        "description": "Use thermal treatment and atmosphere control to tune crystallinity, defects, and surface chemistry.",
+        "description": "Use thermal treatment to tune crystallinity, defects, and surface structure.",
         "methods": [
           "High-temperature Annealing",
-          "Atmosphere Calcination"
+          "Thermal Calcination"
         ]
       },
       {
@@ -1219,10 +1219,10 @@
         },
         {
           "id": "hw-furnace",
-          "nameZh": "高溫爐",
-          "nameEn": "High-Temperature Furnace",
-          "specZh": "支援氣氛鍛燒與退火熱處理",
-          "specEn": "Atmosphere calcination and thermal annealing",
+          "nameZh": "高溫爐（空氣氣氛／無氣氛控制）",
+          "nameEn": "High-Temperature Furnace (Air Atmosphere)",
+          "specZh": "一般空氣氣氛高溫鍛燒與退火熱處理（無氣氛控制）",
+          "specEn": "Air-atmosphere calcination and thermal annealing (ambient air only)",
           "purposeZh": "結晶相調控、缺陷工程與熱穩定性處理",
           "purposeEn": "Phase tuning, defect engineering, and thermal treatment"
         },

@@ -260,7 +260,7 @@ export function PublicationsPage({
             value={filterText}
             onChange={(e) => setFilterText(e.target.value)}
             placeholder="關鍵字篩選（如 MoO3、高熵、I522416、XAS）..."
-            className="w-full rounded-md border border-slate-200 bg-white py-2 pl-9 pr-3 text-sm text-slate-900 placeholder:text-slate-400 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+            className="w-full rounded-md border border-slate-300 bg-white py-2 pl-9 pr-3 text-sm text-slate-900 placeholder:text-slate-400 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100 dark:placeholder:text-slate-400"
           />
         </div>
 

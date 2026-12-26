@@ -123,17 +123,17 @@ export function Navbar({
             type="button"
             onClick={onOpenSearch}
             aria-label={language === 'en' ? 'Search site' : '搜尋全站'}
-            className="inline-flex h-9 items-center gap-1.5 rounded-md border border-slate-200 bg-slate-50 px-2.5 text-xs font-medium text-slate-600 transition-colors hover:border-slate-300 hover:bg-slate-100 hover:text-slate-900 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-slate-700 dark:hover:bg-slate-800"
+            className="inline-flex h-9 items-center gap-1.5 rounded-md border border-slate-200 bg-slate-50 px-2.5 text-xs font-medium text-slate-600 transition-colors hover:border-slate-300 hover:bg-slate-100 hover:text-slate-900 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-slate-600 dark:hover:bg-slate-800 dark:hover:text-white"
           >
             <Search className="h-3.5 w-3.5" aria-hidden="true" />
-            <kbd className="hidden rounded border border-slate-300 bg-white px-1 py-0.5 font-mono text-[10px] text-slate-500 xl:inline dark:border-slate-700 dark:bg-slate-950 dark:text-slate-400">
+            <kbd className="hidden rounded border border-slate-300 bg-white px-1 py-0.5 font-mono text-[10px] text-slate-500 xl:inline dark:border-slate-600 dark:bg-slate-950 dark:text-slate-300">
               ⌘K
             </kbd>
           </button>
 
           <div className="relative hidden items-center sm:flex">
             <Globe
-              className="pointer-events-none absolute left-2.5 h-3.5 w-3.5 text-slate-500 dark:text-slate-400"
+              className="pointer-events-none absolute left-2.5 h-3.5 w-3.5 text-slate-500 dark:text-slate-300"
               aria-hidden="true"
             />
             <label htmlFor="header-language-select" className="sr-only">
@@ -143,16 +143,20 @@ export function Navbar({
               id="header-language-select"
               value={language}
               onChange={(e) => onLanguageChange(e.target.value as LanguageMode)}
-              className="h-9 cursor-pointer appearance-none rounded-md border border-slate-200 bg-white pl-7 pr-7 text-xs font-medium text-slate-700 transition-colors hover:border-slate-300 hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-slate-700"
+              className="h-9 cursor-pointer appearance-none rounded-md border border-slate-300 bg-white pl-7 pr-7 text-xs font-medium text-slate-800 transition-colors hover:border-slate-400 hover:bg-slate-50 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-100 dark:hover:border-slate-500 dark:hover:bg-slate-700"
             >
               {LANGUAGE_OPTIONS.map((opt) => (
-                <option key={opt.value} value={opt.value}>
+                <option
+                  key={opt.value}
+                  value={opt.value}
+                  className="bg-white text-slate-900 dark:bg-slate-800 dark:text-slate-100"
+                >
                   {opt.label}
                 </option>
               ))}
             </select>
             <ChevronDown
-              className="pointer-events-none absolute right-2 h-3.5 w-3.5 text-slate-400"
+              className="pointer-events-none absolute right-2 h-3.5 w-3.5 text-slate-500 dark:text-slate-300"
               aria-hidden="true"
             />
           </div>
@@ -161,7 +165,7 @@ export function Navbar({
             type="button"
             onClick={onToggleTheme}
             aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
-            className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-slate-200 bg-white text-slate-600 transition-colors hover:bg-slate-100 hover:text-slate-900 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-slate-200 bg-white text-slate-600 transition-colors hover:bg-slate-100 hover:text-slate-900 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800 dark:hover:text-white"
           >
             {isDark ? (
               <Sun className="h-4 w-4" aria-hidden="true" />
@@ -225,7 +229,7 @@ export function Navbar({
                 className={`rounded-md px-2.5 py-1 text-xs font-medium ${
                   language === opt.value
                     ? 'bg-blue-600 text-white dark:bg-blue-500'
-                    : 'border border-slate-200 bg-slate-50 text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300'
+                    : 'border border-slate-300 bg-slate-50 text-slate-700 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-100'
                 }`}
               >
                 {opt.label}

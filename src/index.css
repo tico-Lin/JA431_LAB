@@ -12,6 +12,16 @@
   html {
     scroll-behavior: smooth;
     font-family: var(--font-sans);
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  html.dark select option {
+    background-color: #1e293b;
+    color: #f1f5f9;
   }
 
   h1,

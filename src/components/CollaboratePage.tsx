@@ -238,7 +238,7 @@ export function CollaboratePage({ language, dmUrl }: CollaboratePageProps) {
                   setInquiry((prev) => ({ ...prev, companyAndContact: e.target.value }))
                 }
                 placeholder="例：某某科技股份有限公司 / 王經理"
-                className="mt-1.5 w-full rounded-md border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 placeholder:text-slate-400 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+                className="mt-1.5 w-full rounded-md border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 placeholder:text-slate-400 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100 dark:placeholder:text-slate-400"
               />
             </div>
 
@@ -258,7 +258,7 @@ export function CollaboratePage({ language, dmUrl }: CollaboratePageProps) {
                   setInquiry((prev) => ({ ...prev, emailAndPhone: e.target.value }))
                 }
                 placeholder="例：name@company.com / 04-1234-5678"
-                className="mt-1.5 w-full rounded-md border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 placeholder:text-slate-400 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+                className="mt-1.5 w-full rounded-md border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 placeholder:text-slate-400 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100 dark:placeholder:text-slate-400"
               />
             </div>
 
@@ -275,13 +275,26 @@ export function CollaboratePage({ language, dmUrl }: CollaboratePageProps) {
                 onChange={(e) =>
                   setInquiry((prev) => ({ ...prev, collaborationPath: e.target.value }))
                 }
-                className="mt-1.5 w-full rounded-md border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+                className="mt-1.5 w-full rounded-md border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-100"
               >
-                <option value="靜宜大學校方委託專案">靜宜大學校方委託專案</option>
-                <option value="國科會一般型產學合作研究計畫">
+                <option
+                  value="靜宜大學校方委託專案"
+                  className="bg-white text-slate-900 dark:bg-slate-800 dark:text-slate-100"
+                >
+                  靜宜大學校方委託專案
+                </option>
+                <option
+                  value="國科會一般型產學合作研究計畫"
+                  className="bg-white text-slate-900 dark:bg-slate-800 dark:text-slate-100"
+                >
                   國科會一般型產學合作研究計畫（滾動受理）
                 </option>
-                <option value="尚未確定，盼技術初談評估">尚未確定，盼技術初談評估</option>
+                <option
+                  value="尚未確定，盼技術初談評估"
+                  className="bg-white text-slate-900 dark:bg-slate-800 dark:text-slate-100"
+                >
+                  尚未確定，盼技術初談評估
+                </option>
               </select>
             </div>
 
@@ -300,7 +313,7 @@ export function CollaboratePage({ language, dmUrl }: CollaboratePageProps) {
                   setInquiry((prev) => ({ ...prev, materialAndSampleForm: e.target.value }))
                 }
                 placeholder="例：高熵氧化物粉體／塗佈極片／電解液系統與大致數量"
-                className="mt-1.5 w-full rounded-md border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 placeholder:text-slate-400 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+                className="mt-1.5 w-full rounded-md border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 placeholder:text-slate-400 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100 dark:placeholder:text-slate-400"
               />
             </div>
 
@@ -319,7 +332,7 @@ export function CollaboratePage({ language, dmUrl }: CollaboratePageProps) {
                   setInquiry((prev) => ({ ...prev, diagnosticObjective: e.target.value }))
                 }
                 placeholder="請簡述欲釐清之結構演化、介面阻抗、漿料分散或失效現象..."
-                className="mt-1.5 w-full rounded-md border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 placeholder:text-slate-400 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+                className="mt-1.5 w-full rounded-md border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 placeholder:text-slate-400 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100 dark:placeholder:text-slate-400"
               />
             </div>
 
