@@ -1,0 +1,18 @@
+# Navigation Links
+#   To link a homepage widget, specify the URL as a hash `#` followed by the filename of the
+  #     desired widget in your `content/home/` folder.
+  #   The weight parameter defines the order that the links will appear in.
+
+main:
+  - name: "關於我們 / About"
+    url: /#about
+    weight: 10
+  - name: "研究與專利 / Research & Patents"
+    url: /#projects
+    weight: 20
+  - name: "發表文獻 / Publications"
+    url: publications/
+    weight: 30
+  - name: "聯絡我們 / Contact"
+    url: /#contact
+    weight: 40
