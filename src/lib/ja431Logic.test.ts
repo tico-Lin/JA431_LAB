@@ -23,7 +23,7 @@ const rawText = fs.readFileSync(path.join(root, 'src/data/ja431Raw.json'), 'utf-
 const rawJa431 = JSON.parse(rawText);
 const ja431 = buildFusedJa431Data(rawJa431);
 
-test('buildFusedJa431Data loads cleaned 2-tier hardware inventory and outputs with zero toxic strings', () => {
+test('buildFusedJa431Data loads cleaned instrument inventory and outputs with zero toxic strings', () => {
   assert.equal(ja431.labCode, 'JA431');
   assert.equal(ja431.hardwareTiers.length, 2);
   assert.equal(ja431.hardwareTiers[0].items.length, 4);
@@ -93,7 +93,7 @@ test('buildCollaborationMailto generates valid prefilled mailto URI with all 5 f
   assert.doesNotMatch(body, /NT\$|TWD|預估總金額/);
 });
 
-test('buildStudentMailto generates clean student inquiry URI without B2B terms', () => {
+test('buildStudentMailto generates clean student inquiry URI without administrative/tax terms', () => {
   const url = buildStudentMailto({
     nameAndDepartment: '應化三 王同學',
     programLevel: '大學部專題生',

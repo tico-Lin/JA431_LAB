@@ -28,20 +28,20 @@ const ROUTE_TITLES: Record<RoutePath, { zh: string; en: string }> = {
     en: 'JA431 Organic-Inorganic Energy Storage Materials Lab | Providence University',
   },
   '/research': {
-    zh: '機理診斷案例｜JA431 儲能材料研究室',
-    en: 'Diagnostic Cases | JA431 Lab',
+    zh: '代表性研究與分析實例｜JA431 儲能材料研究室',
+    en: 'Selected Research & Analysis Cases | JA431 Lab',
   },
   '/capabilities': {
-    zh: '直操儀器能力｜JA431 儲能材料研究室',
-    en: 'Capabilities & Instrumentation | JA431 Lab',
+    zh: '可使用之儀器｜JA431 儲能材料研究室',
+    en: 'Available Instruments & Analytical Capabilities | JA431 Lab',
   },
   '/publications': {
     zh: '著作、專利與 PI 履歷｜JA431 儲能材料研究室',
     en: 'Publications & PI Profile | JA431 Lab',
   },
   '/collaborate': {
-    zh: '產學合作與簽約規範｜JA431 儲能材料研究室',
-    en: 'Collaborate & Contracting | JA431 Lab',
+    zh: '產學合作與委託研究｜JA431 儲能材料研究室',
+    en: 'Industry-Academia Collaboration & Sponsored Research | JA431 Lab',
   },
   '/join': {
     zh: '加入實驗室｜JA431 儲能材料研究室',

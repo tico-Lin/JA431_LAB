@@ -13,27 +13,27 @@ const AUDIENCE_ROUTES = [
     id: 'rd-team',
     badgeZh: '企業研發 / 工研院技術團隊',
     badgeEn: 'R&D / Technical Teams',
-    titleZh: '機理診斷案例與直操儀器清單',
-    titleEn: 'Diagnostic Cases & Hardware Matrix',
-    descZh: '檢視 Problem → Method → Output 診斷案例，以及本室自有與應化系內 2 層直操硬體規格。',
-    descEn: 'Review Problem → Method → Output cases and our two-tier direct-access instrument list.',
+    titleZh: '代表性研究實例與可使用之儀器',
+    titleEn: 'Research Cases & Available Instruments',
+    descZh: '瀏覽代表性研究與分析實例，以及實驗室持有與化學系持有之儀器規格說明。',
+    descEn: 'Explore selected research cases and instruments held by JA431 Lab and the Department of Applied Chemistry.',
     href: '#/capabilities',
-    ctaZh: '前往儀器能力',
-    ctaEn: 'View Capabilities',
+    ctaZh: '查看可使用之儀器',
+    ctaEn: 'Available Instruments',
     secondaryHref: '#/research',
-    secondaryZh: '診斷案例',
+    secondaryZh: '研究實例',
     secondaryEn: 'Cases',
   },
   {
     id: 'decision-maker',
-    badgeZh: '企業主管 / PM / 採購法務',
-    badgeEn: 'Managers / Procurement / Legal',
-    titleZh: '合作邊界、簽約流程與合規條款',
-    titleEn: 'Scope, Contracting & Compliance',
-    descZh: '確認受理與不受理邊界、校方委託與國科會產學路徑、研發處 4 步簽約流程與強制合規聲明。',
-    descEn: 'Verify In-Scope vs Out-of-Scope boundaries, PU contracting paths, and mandatory compliance notices.',
+    badgeZh: '企業主管 / 專案聯絡人 / 行政法務',
+    badgeEn: 'Managers / Contacts / Legal',
+    titleZh: '合作範疇、簽約流程與相關法規說明',
+    titleEn: 'Scope, Contracting & Regulations',
+    descZh: '了解研究與合作範疇、校方委託與國科會產學路徑、研發處簽約流程與相關法規說明。',
+    descEn: 'Review collaboration areas, contracting pathways, university workflow, and applicable regulations.',
     href: '#/collaborate',
-    ctaZh: '前往產學合作專頁',
+    ctaZh: '產學合作與委託研究',
     ctaEn: 'Collaborate',
   },
   {
@@ -82,18 +82,18 @@ export function HomePage({ language, onNavigate, dmUrl }: HomePageProps) {
             </p>
             <h1 className="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-slate-950 sm:text-5xl sm:leading-tight dark:text-white">
               {isEn
-                ? 'Cross-Modal Root-Cause Diagnostics for Early-Stage Energy Storage Materials'
-                : '早期探索型儲能材料跨表徵根因診斷夥伴'}
+                ? 'Structural Characterization & Electrochemical Mechanism Research'
+                : '儲能材料結構分析與電化學機理研究'}
             </h1>
             {isBilingual && (
               <p className="mt-2 text-lg font-medium text-slate-600 dark:text-slate-300">
-                Cross-Modal Root-Cause Diagnostics for Early-Stage Energy Storage Materials
+                Structural Characterization &amp; Electrochemical Mechanism Research
               </p>
             )}
             <p className="mt-5 text-base leading-relaxed text-slate-700 sm:text-lg dark:text-slate-300">
               {isEn
-                ? `${compliance.piDirectFactEn} Focus areas: material structural analysis and electrochemical mechanism diagnosis.`
-                : `聚焦材料結構分析與電化學機理診斷；${compliance.piDirectFactZh}`}
+                ? `Integrating material characterization and electrochemical analysis to support energy storage research and failure mechanism studies. ${compliance.piDirectFactEn}`
+                : `結合材料表徵與電化學分析，協助儲能材料研發與失效機制探討。${compliance.piDirectFactZh}`}
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">
@@ -102,7 +102,7 @@ export function HomePage({ language, onNavigate, dmUrl }: HomePageProps) {
                 onClick={(e) => handleNav(e, '#/collaborate')}
                 className="inline-flex items-center gap-2 rounded-md bg-blue-700 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-blue-800 dark:bg-blue-600 dark:hover:bg-blue-500"
               >
-                <span>{isEn ? 'Collaboration & Contracting' : '產學合作與簽約流程'}</span>
+                <span>{isEn ? 'Collaboration & Sponsored Research' : '產學合作與委託研究'}</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </a>
               <a
@@ -110,24 +110,22 @@ export function HomePage({ language, onNavigate, dmUrl }: HomePageProps) {
                 onClick={(e) => handleNav(e, '#/capabilities')}
                 className="inline-flex items-center gap-2 rounded-md border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-800 transition-colors hover:border-slate-400 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800"
               >
-                <span>{isEn ? 'Direct-Access Instruments' : '查看直操儀器清單'}</span>
+                <span>{isEn ? 'Available Instruments' : '查看可使用之儀器'}</span>
               </a>
             </div>
           </div>
         </div>
       </section>
 
-      {/* In-Scope 3 Core Problem Categories */}
+      {/* Primary Research & Collaboration Areas */}
       <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
           <div>
             <h2 className="text-2xl font-bold tracking-tight text-slate-950 dark:text-white">
-              {isEn ? 'Three In-Scope Diagnostic Problems' : '核心受理的 3 類診斷問題'}
+              {isEn ? 'Research & Collaboration Areas' : '研究與合作範疇'}
             </h2>
             <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-400">
-              {isEn
-                ? 'No public unit prices. All engagements are formally quoted and reviewed via PU Office of R&D.'
-                : compliance.pricingPolicyZh}
+              {isEn ? compliance.pricingPolicyEn : compliance.pricingPolicyZh}
             </p>
           </div>
           <a
@@ -135,7 +133,7 @@ export function HomePage({ language, onNavigate, dmUrl }: HomePageProps) {
             onClick={(e) => handleNav(e, '#/research')}
             className="inline-flex items-center gap-1 text-sm font-semibold text-blue-700 hover:underline dark:text-cyan-400"
           >
-            <span>{isEn ? 'Read diagnostic cases' : '閱讀診斷案例'}</span>
+            <span>{isEn ? 'View selected cases' : '瀏覽代表性研究實例'}</span>
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </a>
         </div>
@@ -147,7 +145,7 @@ export function HomePage({ language, onNavigate, dmUrl }: HomePageProps) {
               className="rounded-lg border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900/60"
             >
               <p className="font-mono text-xs font-semibold text-blue-700 dark:text-cyan-400">
-                IN-SCOPE 0{idx + 1}
+                {isEn ? `AREA 0${idx + 1}` : `主要方向 0${idx + 1}`}
               </p>
               <h3 className="mt-2 text-lg font-bold text-slate-900 dark:text-white">
                 {isEn ? row.inScopeEn : row.inScopeZh}
@@ -165,11 +163,11 @@ export function HomePage({ language, onNavigate, dmUrl }: HomePageProps) {
         </div>
       </section>
 
-      {/* 4 Audience Routing Entry Cards */}
+      {/* Audience Navigation Cards */}
       <section className="border-y border-slate-200 bg-slate-50/70 py-14 dark:border-slate-800 dark:bg-slate-900/40">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-bold tracking-tight text-slate-950 dark:text-white">
-            {isEn ? 'Navigate by Role' : '依訪客身分快速分流'}
+            {isEn ? 'Navigate by Role' : '訪客導覽'}
           </h2>
           <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {AUDIENCE_ROUTES.map((card) => (
@@ -213,21 +211,21 @@ export function HomePage({ language, onNavigate, dmUrl }: HomePageProps) {
         </div>
       </section>
 
-      {/* Evergreen DM Preview & Download */}
+      {/* Collaboration Brochure Preview & Download */}
       <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="flex flex-col items-start justify-between gap-6 rounded-xl border border-slate-200 bg-slate-900 p-8 text-white md:flex-row md:items-center dark:border-slate-700 dark:bg-slate-900">
           <div className="max-w-2xl">
             <div className="inline-flex items-center gap-2 font-mono text-xs font-semibold text-cyan-300">
               <FileText className="h-4 w-4" aria-hidden="true" />
-              <span>EVERGREEN DM · 2-PAGE A4 PDF</span>
+              <span>COLLABORATION BROCHURE · A4 PDF</span>
             </div>
             <h2 className="mt-2 text-2xl font-bold tracking-tight">
-              {isEn ? 'JA431 Collaboration Overview (2-Page A4 PDF)' : 'JA431 產學合作與材料診斷簡章（2 頁 A4 PDF）'}
+              {isEn ? 'Collaboration Brochure (2-Page A4 PDF)' : 'JA431 產學合作簡章（2 頁 A4 PDF）'}
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-slate-300">
               {isEn
-                ? 'Contains In-Scope/Out-of-Scope matrix, 2-tier direct-access instruments, PU contracting workflow, and full compliance disclaimers. Direct download, no sign-up required.'
-                : '彙整受理邊界、2 層直操硬體清單、兩條合法合作路徑、研發處 4 步簽約流程與完整合規免責聲明。免登入、免留資直接預覽或下載轉呈主管與採購單位。'}
+                ? 'Summarizes research and collaboration areas, available instruments, contracting workflow, and applicable regulations. Available to view online or download as PDF.'
+                : '彙整研究與合作範疇、可使用之儀器、合作路徑、研發處簽約流程與相關法規說明，可直接線上閱覽或下載 PDF 簡章。'}
             </p>
           </div>
 
@@ -239,7 +237,7 @@ export function HomePage({ language, onNavigate, dmUrl }: HomePageProps) {
               className="inline-flex items-center gap-2 rounded-md border border-slate-500 bg-transparent px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-slate-800"
             >
               <ExternalLink className="h-4 w-4" aria-hidden="true" />
-              <span>{isEn ? 'Preview PDF' : '線上預覽（新分頁開啟 PDF）'}</span>
+              <span>{isEn ? 'View Online (PDF)' : '線上閱覽（PDF）'}</span>
             </a>
             <a
               href={dmUrl}
@@ -247,7 +245,7 @@ export function HomePage({ language, onNavigate, dmUrl }: HomePageProps) {
               className="inline-flex items-center gap-2 rounded-md bg-white px-4 py-2.5 text-sm font-semibold text-slate-900 transition-colors hover:bg-slate-100"
             >
               <FileDown className="h-4 w-4" aria-hidden="true" />
-              <span>{isEn ? 'Download 2-Page A4 PDF' : '下載 2 頁 A4 合作簡章（PDF）'}</span>
+              <span>{isEn ? 'Download PDF Brochure' : '下載產學合作簡章（PDF）'}</span>
             </a>
           </div>
         </div>

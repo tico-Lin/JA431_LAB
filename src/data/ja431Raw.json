@@ -122,7 +122,7 @@
       "name": "有機-無機儲能材料研究室",
       "fullName": "靜宜大學化學系 有機-無機儲能材料研究室",
       "institution": "靜宜大學應用化學系",
-      "description": "本研究室聚焦早期探索型儲能材料之結構分析與電化學機理診斷，整合合成改質、跨表徵結構與形貌分析及電化學評估，由 PI 親自對接實驗設計與數據判讀。",
+      "description": "本研究室致力於儲能材料結構分析與電化學機理研究，結合材料表徵與電化學分析，由計畫主持人直接參與實驗規劃與數據判讀。",
       "website": "https://chem.pu.edu.tw/p/403-1108-30.php?Lang=zh-tw",
       "director": {
         "name": "許峰豪",
@@ -265,7 +265,7 @@
       "name": "Organic-Inorganic Energy Storage Materials Laboratory",
       "fullName": "Organic-Inorganic Energy Storage Materials Laboratory, Department of Chemistry, Providence University",
       "institution": "Department of Applied Chemistry, Providence University",
-      "description": "JA431 Lab focuses on cross-modal structural characterization and electrochemical mechanism diagnosis for early-stage energy storage materials, with PI-direct experimental design and data interpretation.",
+      "description": "JA431 Lab focuses on structural characterization and electrochemical mechanism research for energy storage materials, with experimental planning and data interpretation led directly by the Principal Investigator.",
       "website": "https://chem.pu.edu.tw/p/403-1108-30.php?Lang=zh-tw",
       "director": {
         "name": "Feng-Hao Hsu",
@@ -1201,12 +1201,12 @@
   },
   "hardwareTiers": [
     {
-      "id": "tier-1-ja431",
+      "id": "lab-ja431",
       "tier": 1,
-      "nameZh": "本室自有（JA431 實驗室直操）",
-      "nameEn": "In-Lab Owned (JA431 Direct Operation)",
-      "descriptionZh": "由 JA431 實驗室直接操作與排程，聚焦電極製備、熱處理改質與多尺度電化學機理診斷。",
-      "descriptionEn": "Directly operated and scheduled inside JA431 for electrode preparation, thermal tuning, and electrochemical mechanism diagnosis.",
+      "nameZh": "實驗室持有（JA431 研究室）",
+      "nameEn": "Laboratory Instruments (JA431 Lab)",
+      "descriptionZh": "JA431 研究室持有之核心儀器，用於電極製備、熱處理與電化學分析。",
+      "descriptionEn": "Core instruments held in JA431 Lab for electrode preparation, thermal treatment, and electrochemical analysis.",
       "items": [
         {
           "id": "hw-sp50e",
@@ -1247,12 +1247,12 @@
       ]
     },
     {
-      "id": "tier-2-pu-chem",
+      "id": "dept-pu-chem",
       "tier": 2,
-      "nameZh": "靜宜應化系內直操",
-      "nameEn": "PU Applied Chemistry Dept. Direct Access",
-      "descriptionZh": "靜宜大學應用化學系內可直接操作之核心分析設備，支援結構、形貌、熱行為與光譜交叉比對。",
-      "descriptionEn": "Departmental instruments directly accessible within Providence University Department of Applied Chemistry for cross-modal characterization.",
+      "nameZh": "化學系持有（靜宜大學應用化學系）",
+      "nameEn": "Departmental Instruments (Dept. of Applied Chemistry)",
+      "descriptionZh": "靜宜大學應用化學系持有並開放系內研究使用之分析儀器，支援晶相、形貌、光譜與熱行為表徵。",
+      "descriptionEn": "Departmental analytical instruments held by the Department of Applied Chemistry, Providence University, supporting structural, morphological, spectroscopic, and thermal characterization.",
       "items": [
         {
           "id": "hw-xrd",

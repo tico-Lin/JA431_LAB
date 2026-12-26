@@ -40,13 +40,14 @@ export function CollaboratePage({ language, dmUrl }: CollaboratePageProps) {
       <header className="flex flex-col justify-between gap-6 border-b border-slate-200 pb-8 lg:flex-row lg:items-end dark:border-slate-800">
         <div className="max-w-3xl">
           <p className="font-mono text-xs font-semibold text-blue-700 uppercase dark:text-cyan-400">
-            {isEn ? 'Industry-Academia Collaboration & Contracting' : 'B2B 簽約與合作專頁'}
+            {isEn ? 'Industry-Academia Collaboration & Sponsored Research' : '產學合作與委託研究'}
           </p>
           <h1 className="mt-2 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl dark:text-white">
-            {isEn ? 'Collaborate & Contracting Workflow' : '產學合作路徑與簽約規範'}
+            {isEn ? 'Collaboration & Contracting Workflow' : '產學合作與委託研究'}
           </h1>
           <p className="mt-3 text-base leading-relaxed text-slate-600 dark:text-slate-300">
-            {compliance.pricingPolicyZh} {compliance.piDirectFactZh}
+            {compliance.pricingPolicyZh}
+            {compliance.piDirectFactZh}
           </p>
           {(language === 'en' || language === 'bilingual') && (
             <p className="mt-3 text-sm italic text-amber-800 dark:text-amber-300">
@@ -63,7 +64,7 @@ export function CollaboratePage({ language, dmUrl }: CollaboratePageProps) {
             className="inline-flex items-center gap-1.5 rounded-md border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-800 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
           >
             <ExternalLink className="h-4 w-4" aria-hidden="true" />
-            <span>{isEn ? 'Preview DM (PDF)' : '線上預覽 PDF'}</span>
+            <span>{isEn ? 'View Online (PDF)' : '線上閱覽（PDF）'}</span>
           </a>
           <a
             href={dmUrl}
@@ -71,15 +72,15 @@ export function CollaboratePage({ language, dmUrl }: CollaboratePageProps) {
             className="inline-flex items-center gap-1.5 rounded-md bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white hover:bg-slate-800 dark:bg-blue-600 dark:hover:bg-blue-500"
           >
             <FileDown className="h-4 w-4" aria-hidden="true" />
-            <span>{isEn ? 'Download 2-Page A4 PDF' : '下載 2 頁 A4 合作簡章（PDF）'}</span>
+            <span>{isEn ? 'Download PDF Brochure' : '下載產學合作簡章（PDF）'}</span>
           </a>
         </div>
       </header>
 
-      {/* Section 1: In-Scope × Out-of-Scope Boundary Table (Traditional Chinese authoritative) */}
+      {/* Section 1: Research & Collaboration Areas Table */}
       <section lang="zh-Hant" className="mt-10">
         <h2 className="text-2xl font-bold tracking-tight text-slate-950 dark:text-white">
-          1. 受理與不受理邊界（In-Scope × Out-of-Scope）
+          1. 研究與合作範疇
         </h2>
         <div
           tabIndex={0}
@@ -89,28 +90,28 @@ export function CollaboratePage({ language, dmUrl }: CollaboratePageProps) {
         >
           <table className="responsive-scope-table w-full border-collapse text-left text-sm">
             <caption id="scope-boundary-caption" className="sr-only">
-              JA431 受理與不受理範圍對照表
+              JA431 研究與合作範疇對照表
             </caption>
             <thead>
               <tr className="border-b border-slate-200 bg-slate-50 text-xs font-semibold text-slate-800 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100">
                 <th scope="col" className="w-1/2 px-5 py-3.5 text-emerald-800 dark:text-emerald-300">
-                  受理範圍（In-Scope）
+                  主要合作方向
                 </th>
                 <th scope="col" className="w-1/2 border-l border-slate-200 px-5 py-3.5 text-rose-800 dark:border-slate-700 dark:text-rose-300">
-                  不受理範圍（Out-of-Scope）
+                  非屬本室服務範疇
                 </th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-200 dark:divide-slate-800">
               {compliance.scopeTable.map((row) => (
                 <tr key={row.inScopeZh} className="align-top">
-                  <td className="px-5 py-4" data-label="受理範圍（In-Scope）">
+                  <td className="px-5 py-4" data-label="主要合作方向">
                     <p className="font-bold text-slate-900 dark:text-white">{row.inScopeZh}</p>
                     <p className="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
                       {row.inDetailZh}
                     </p>
                   </td>
-                  <td className="px-5 py-4 sm:border-l sm:border-slate-200 sm:dark:border-slate-800" data-label="不受理範圍（Out-of-Scope）">
+                  <td className="px-5 py-4 sm:border-l sm:border-slate-200 sm:dark:border-slate-800" data-label="非屬本室服務範疇">
                     <p className="font-bold text-rose-700 dark:text-rose-300">{row.outOfScopeZh}</p>
                     <p className="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
                       {row.outDetailZh}
@@ -123,10 +124,10 @@ export function CollaboratePage({ language, dmUrl }: CollaboratePageProps) {
         </div>
       </section>
 
-      {/* Section 2: Two Legal Collaboration Paths */}
+      {/* Section 2: Collaboration Paths */}
       <section lang="zh-Hant" className="mt-12">
         <h2 className="text-2xl font-bold tracking-tight text-slate-950 dark:text-white">
-          2. 兩條合法合作路徑
+          2. 合作路徑
         </h2>
         <div className="mt-5 grid grid-cols-1 gap-6 md:grid-cols-2">
           {compliance.collaborationPaths.map((path, idx) => (
@@ -135,7 +136,7 @@ export function CollaboratePage({ language, dmUrl }: CollaboratePageProps) {
               className="rounded-xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900/70"
             >
               <p className="font-mono text-xs font-semibold text-blue-700 dark:text-cyan-400">
-                PATH 0{idx + 1}
+                途徑 0{idx + 1}
               </p>
               <h3 className="mt-1.5 text-xl font-bold text-slate-950 dark:text-white">
                 {path.titleZh}
@@ -151,10 +152,10 @@ export function CollaboratePage({ language, dmUrl }: CollaboratePageProps) {
         </div>
       </section>
 
-      {/* Section 3: 4-Step PU Office of R&D Contracting Workflow */}
+      {/* Section 3: Contracting Workflow */}
       <section lang="zh-Hant" className="mt-12">
         <h2 className="text-2xl font-bold tracking-tight text-slate-950 dark:text-white">
-          3. 研發處 4 步簽約流程
+          3. 研發處簽約流程
         </h2>
         <ol className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {compliance.contractSteps.map((s) => (
@@ -163,7 +164,7 @@ export function CollaboratePage({ language, dmUrl }: CollaboratePageProps) {
               className="rounded-xl border border-slate-200 bg-slate-50 p-5 dark:border-slate-800 dark:bg-slate-900/60"
             >
               <p className="font-mono text-xs font-semibold text-blue-700 dark:text-cyan-400">
-                STEP {s.step}
+                步驟 {s.step}
               </p>
               <h3 className="mt-1.5 text-base font-bold text-slate-950 dark:text-white">
                 {s.titleZh}
@@ -176,7 +177,7 @@ export function CollaboratePage({ language, dmUrl }: CollaboratePageProps) {
         </ol>
       </section>
 
-      {/* Section 4: Verbatim Mandatory Compliance & Tax Disclaimers */}
+      {/* Section 4: Collaboration Guidelines & Applicable Regulations */}
       <section
         lang="zh-Hant"
         className="mt-12 rounded-xl border border-amber-300 bg-amber-50/70 p-6 sm:p-8 dark:border-amber-800/70 dark:bg-amber-950/25"
@@ -184,7 +185,7 @@ export function CollaboratePage({ language, dmUrl }: CollaboratePageProps) {
         <div className="flex items-center gap-2 text-amber-900 dark:text-amber-200">
           <ShieldAlert className="h-5 w-5 shrink-0" aria-hidden="true" />
           <h2 className="text-xl font-bold tracking-tight">
-            4. 強制合規聲明與稅務免責
+            4. 合作規範與相關法規說明
           </h2>
         </div>
         <ol className="mt-5 space-y-4 text-sm leading-relaxed text-slate-800 dark:text-slate-200">
@@ -204,14 +205,14 @@ export function CollaboratePage({ language, dmUrl }: CollaboratePageProps) {
         </ol>
       </section>
 
-      {/* Section 5: Structured 5-Field mailto Inquiry + Evergreen DM */}
+      {/* Section 5: Structured Inquiry & Collaboration Brochure */}
       <section id="inquiry" className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-12">
         <div className="rounded-xl border border-slate-200 bg-white p-6 sm:p-8 lg:col-span-8 dark:border-slate-800 dark:bg-slate-900/70">
           <h2 className="text-2xl font-bold tracking-tight text-slate-950 dark:text-white">
-            5. 技術初談結構化洽詢（{compliance.contactEmail}）
+            5. 技術初談洽詢（{compliance.contactEmail}）
           </h2>
           <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">
-            填妥以下 5 項基本資訊後，點擊按鈕將自動開啟您的郵件軟體並預填主旨與內容（不會在本網站儲存資料，亦無價格試算功能）。
+            填妥以下 5 項基本資訊後，點擊按鈕將自動開啟您的郵件軟體並預填主旨與內容，由計畫主持人直接聯繫初談。
           </p>
 
           <form
@@ -308,7 +309,7 @@ export function CollaboratePage({ language, dmUrl }: CollaboratePageProps) {
                 htmlFor="collab-objective"
                 className="block text-sm font-semibold text-slate-800 dark:text-slate-200"
               >
-                5. 核心診斷問題與目標
+                5. 核心分析議題與目標
               </label>
               <textarea
                 id="collab-objective"
@@ -354,13 +355,13 @@ export function CollaboratePage({ language, dmUrl }: CollaboratePageProps) {
         <aside className="flex flex-col justify-between gap-6 rounded-xl border border-slate-200 bg-slate-50 p-6 lg:col-span-4 dark:border-slate-800 dark:bg-slate-900/50">
           <div>
             <p className="font-mono text-xs font-semibold text-blue-700 uppercase dark:text-cyan-400">
-              Evergreen DM
+              COLLABORATION BROCHURE
             </p>
             <h3 className="mt-2 text-lg font-bold text-slate-950 dark:text-white">
-              下載 2 頁 A4 合作簡章
+              產學合作簡章（2 頁 A4 PDF）
             </h3>
             <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-              方便直接轉呈主管、研發處、採購與法務單位內部簽核；免登入、免留資直接取得最新 PDF。
+              彙整本室合作範疇、可使用之儀器與簽約說明，可直接線上閱覽或下載 PDF 簡章，方便提供內部討論與審查參考。
             </p>
             <div className="mt-5 flex flex-col gap-2.5">
               <a
@@ -370,7 +371,7 @@ export function CollaboratePage({ language, dmUrl }: CollaboratePageProps) {
                 className="inline-flex items-center justify-center gap-2 rounded-md border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-800 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
               >
                 <ExternalLink className="h-4 w-4" aria-hidden="true" />
-                <span>線上預覽（新分頁開啟 PDF）</span>
+                <span>線上閱覽（PDF）</span>
               </a>
               <a
                 href={dmUrl}
@@ -378,7 +379,7 @@ export function CollaboratePage({ language, dmUrl }: CollaboratePageProps) {
                 className="inline-flex items-center justify-center gap-2 rounded-md bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white hover:bg-slate-800 dark:bg-blue-600 dark:hover:bg-blue-500"
               >
                 <FileDown className="h-4 w-4" aria-hidden="true" />
-                <span>下載 2 頁 A4 合作簡章（PDF）</span>
+                <span>下載產學合作簡章（PDF）</span>
               </a>
             </div>
           </div>

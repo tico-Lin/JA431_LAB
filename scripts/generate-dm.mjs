@@ -14,7 +14,7 @@ const ja431Raw = JSON.parse(
 );
 
 const outPdf = path.join(rootDir, 'public/dm', compliance.dmFileName);
-const outHtml = path.join('/tmp', 'ja431-evergreen-dm.html');
+const outHtml = path.join('/tmp', 'ja431-collaboration-brochure.html');
 
 const escapeHtml = (str) =>
   String(str)
@@ -35,11 +35,11 @@ const qrSvg = await QRCode.toString(compliance.qrTargetUrl, {
   },
 });
 
-const tier1 = ja431Raw.hardwareTiers[0];
-const tier2 = ja431Raw.hardwareTiers[1];
+const labGroup = ja431Raw.hardwareTiers[0];
+const deptGroup = ja431Raw.hardwareTiers[1];
 
-const renderTierRows = (tier) =>
-  tier.items
+const renderInstrumentRows = (group) =>
+  group.items
     .map(
       (item) => `
       <tr>
@@ -60,7 +60,7 @@ const renderScopeRows = () =>
           <div class="cell-desc">${escapeHtml(row.inDetailZh)}</div>
         </td>
         <td>
-          <div class="cell-title out-title">✕ ${escapeHtml(row.outOfScopeZh)}</div>
+          <div class="cell-title out-title">— ${escapeHtml(row.outOfScopeZh)}</div>
           <div class="cell-desc">${escapeHtml(row.outDetailZh)}</div>
         </td>
       </tr>`,
@@ -72,7 +72,7 @@ const renderPaths = () =>
     .map(
       (p, idx) => `
       <div class="path-card">
-        <div class="path-label">PATH 0${idx + 1}</div>
+        <div class="path-label">途徑 0${idx + 1}</div>
         <div class="path-title">${escapeHtml(p.titleZh)}</div>
         <div class="path-sub">${escapeHtml(p.subtitleZh)}</div>
         <ul class="path-list">
@@ -87,7 +87,7 @@ const renderSteps = () =>
     .map(
       (s, idx) => `
       <div class="step-box">
-        <div class="step-num">STEP ${escapeHtml(s.step)}</div>
+        <div class="step-num">步驟 ${escapeHtml(s.step)}</div>
         <div class="step-title">${escapeHtml(s.titleZh)}</div>
         <div class="step-desc">${escapeHtml(s.descZh)}</div>
       </div>${idx < compliance.contractSteps.length - 1 ? '<div class="step-arrow">→</div>' : ''}`,
@@ -110,7 +110,7 @@ const html = `<!doctype html>
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8" />
-<title>JA431 有機-無機儲能材料研究室 產學合作簡章 (Evergreen DM)</title>
+<title>JA431 有機-無機儲能材料研究室 產學合作簡章</title>
 <style>
   @page {
     size: A4;
@@ -165,19 +165,19 @@ const html = `<!doctype html>
     margin-top: 4px;
     font-size: 16.5pt;
     font-weight: 800;
-    line-height: 1.25;
+    line-height: 1.28;
   }
   .hero-positioning {
-    margin-top: 7px;
-    font-size: 10.5pt;
-    font-weight: 700;
+    margin-top: 6px;
+    font-size: 10pt;
+    font-weight: 600;
     color: #f8fafc;
   }
   .hero-sub {
     margin-top: 4px;
-    font-size: 8.8pt;
+    font-size: 8.5pt;
     color: #cbd5e1;
-    line-height: 1.45;
+    line-height: 1.48;
   }
 
   .section {
@@ -222,8 +222,8 @@ const html = `<!doctype html>
   }
   .scope-table th.out-head {
     width: 50%;
-    background: #fff1f2;
-    color: #9f1239;
+    background: #f8fafc;
+    color: #334155;
     font-size: 8.5pt;
     font-weight: 700;
   }
@@ -233,11 +233,11 @@ const html = `<!doctype html>
     margin-bottom: 2px;
   }
   .in-title { color: #065f46; }
-  .out-title { color: #9f1239; }
+  .out-title { color: #475569; }
   .cell-desc { color: #334155; font-size: 7.8pt; }
 
-  /* Hardware tables */
-  .tier-header {
+  /* Instrument tables */
+  .group-header {
     margin-top: 9px;
     background: #f1f5f9;
     border-left: 3.5px solid #2563eb;
@@ -248,7 +248,7 @@ const html = `<!doctype html>
     display: flex;
     justify-content: space-between;
   }
-  .tier-header span.tier-en {
+  .group-header span.group-en {
     font-size: 7.2pt;
     color: #475569;
     font-weight: 500;
@@ -372,7 +372,7 @@ const html = `<!doctype html>
     color: #2563eb;
   }
   .step-num {
-    font-size: 6.8pt;
+    font-size: 6.9pt;
     font-weight: 800;
     color: #2563eb;
     letter-spacing: 0.04em;
@@ -382,27 +382,28 @@ const html = `<!doctype html>
     font-size: 8.6pt;
     font-weight: 800;
     color: #0f172a;
+    white-space: nowrap;
   }
   .step-desc {
     margin-top: 3px;
     font-size: 7.2pt;
-    line-height: 1.4;
+    line-height: 1.42;
     color: #475569;
   }
 
-  /* Verbatim Compliance Box */
+  /* Regulations Box */
   .compliance-box {
     margin-top: 12px;
-    border: 1.1px solid #d97706;
-    border-left: 4px solid #b45309;
-    background: #fffbeb;
+    border: 1px solid #cbd5e1;
+    border-left: 4px solid #1e3a8a;
+    background: #f8fafc;
     border-radius: 5px;
     padding: 10px 13px;
   }
   .compliance-title {
     font-size: 9.8pt;
     font-weight: 800;
-    color: #78350f;
+    color: #0f172a;
     margin-bottom: 6px;
   }
   .compliance-list {
@@ -415,7 +416,7 @@ const html = `<!doctype html>
   .compliance-list li + li {
     margin-top: 5px;
     padding-top: 5px;
-    border-top: 0.5px dashed #fcd34d;
+    border-top: 0.5px dashed #cbd5e1;
   }
   .compliance-list strong {
     color: #0f172a;
@@ -440,7 +441,7 @@ const html = `<!doctype html>
     color: #1e293b;
   }
   .contact-heading {
-    font-size: 10.2pt;
+    font-size: 9.8pt;
     font-weight: 800;
     color: #0f172a;
     margin-bottom: 3px;
@@ -491,22 +492,22 @@ const html = `<!doctype html>
   <section class="page">
     <div>
       <header class="hero">
-        <div class="hero-eyebrow">靜宜大學應用化學系 · 有機-無機儲能材料研究室（JA431）｜EVERGREEN 產學合作簡章</div>
-        <h1 class="hero-title">早期探索型儲能材料跨表徵根因診斷夥伴</h1>
-        <div class="hero-positioning">核心主線：材料結構分析與電化學機理診斷</div>
-        <div class="hero-sub">${escapeHtml(compliance.piDirectFactZh)} 聚焦儲能電極材料結構演化、介面阻抗與複合材料熱行為診斷；不公告單價，一律經靜宜大學研究發展處審查專案報價。</div>
+        <div class="hero-eyebrow">靜宜大學應用化學系 · 有機-無機儲能材料研究室（JA431）｜產學合作簡章</div>
+        <h1 class="hero-title">儲能材料結構分析與電化學機理研究</h1>
+        <div class="hero-positioning">結合材料表徵與電化學分析，協助儲能材料研發與失效機制探討</div>
+        <div class="hero-sub">${escapeHtml(compliance.piDirectFactZh)}${escapeHtml(compliance.pricingPolicyZh)}</div>
       </header>
 
       <div class="section">
         <div class="section-title">
-          <span>一、受理與不受理邊界（In-Scope × Out-of-Scope）</span>
-          <span class="section-tag">請於初談前確認需求是否落於受理範圍</span>
+          <span>一、研究與合作範疇</span>
+          <span class="section-tag">供合作洽談前參考</span>
         </div>
         <table class="scope-table">
           <thead>
             <tr>
-              <th class="in-head">受理範圍（In-Scope）</th>
-              <th class="out-head">不受理範圍（Out-of-Scope）</th>
+              <th class="in-head">主要合作方向</th>
+              <th class="out-head">非屬本室服務範疇</th>
             </tr>
           </thead>
           <tbody>
@@ -517,47 +518,47 @@ const html = `<!doctype html>
 
       <div class="section">
         <div class="section-title">
-          <span>二、2 層直操硬體清單</span>
-          <span class="section-tag">JA431 本室自有 ＋ 靜宜應化系內直操</span>
+          <span>二、可使用之儀器</span>
+          <span class="section-tag">JA431 研究室與靜宜大學應用化學系</span>
         </div>
 
-        <div class="tier-header">
-          <span>Tier 1 · ${escapeHtml(tier1.nameZh)}</span>
-          <span class="tier-en">${escapeHtml(tier1.nameEn)}</span>
+        <div class="group-header">
+          <span>${escapeHtml(labGroup.nameZh)}</span>
+          <span class="group-en">${escapeHtml(labGroup.nameEn)}</span>
         </div>
         <table class="hw-table">
           <thead>
             <tr>
               <th>儀器名稱與型號</th>
-              <th>核心規格與模式</th>
-              <th>對應診斷用途</th>
+              <th>主要規格與量測模式</th>
+              <th>主要研究用途</th>
             </tr>
           </thead>
           <tbody>
-            ${renderTierRows(tier1)}
+            ${renderInstrumentRows(labGroup)}
           </tbody>
         </table>
 
-        <div class="tier-header">
-          <span>Tier 2 · ${escapeHtml(tier2.nameZh)}</span>
-          <span class="tier-en">${escapeHtml(tier2.nameEn)}</span>
+        <div class="group-header">
+          <span>${escapeHtml(deptGroup.nameZh)}</span>
+          <span class="group-en">${escapeHtml(deptGroup.nameEn)}</span>
         </div>
         <table class="hw-table">
           <thead>
             <tr>
               <th>儀器名稱與型號</th>
-              <th>核心規格與模式</th>
-              <th>對應診斷用途</th>
+              <th>主要規格與量測模式</th>
+              <th>主要研究用途</th>
             </tr>
           </thead>
           <tbody>
-            ${renderTierRows(tier2)}
+            ${renderInstrumentRows(deptGroup)}
           </tbody>
         </table>
       </div>
 
       <div class="policy-bar">
-        <strong>報價與受理原則：</strong>${escapeHtml(compliance.pricingPolicyZh)} 所有產學合作與委託分析案均須由靜宜大學與合作單位正式簽約用印，不提供公開單價表或線上估價試算。
+        <strong>費用說明：</strong>${escapeHtml(compliance.pricingPolicyZh)} 所有產學合作與委託分析案皆須由靜宜大學與合作單位正式簽約辦理。
       </div>
     </div>
 
@@ -565,7 +566,7 @@ const html = `<!doctype html>
       <p class="footnote">${escapeHtml(compliance.externalFacilityFootnoteZh)}</p>
       <div class="page-foot">
         <span>靜宜大學應用化學系 JA431 有機-無機儲能材料研究室</span>
-        <span>Evergreen Edition · Page 1 / 2</span>
+        <span>產學合作簡章 · Page 1 / 2</span>
       </div>
     </div>
   </section>
@@ -574,14 +575,14 @@ const html = `<!doctype html>
   <section class="page">
     <div>
       <header class="p2-header">
-        <div class="p2-header-title">合作路徑、簽約流程與強制合規聲明</div>
+        <div class="p2-header-title">合作路徑、簽約流程與相關法規說明</div>
         <div class="p2-header-meta">JA431 Lab · Providence University</div>
       </header>
 
       <div class="section">
         <div class="section-title">
-          <span>三、兩條合法合作路徑</span>
-          <span class="section-tag">依合作深度與期程選擇</span>
+          <span>三、合作路徑</span>
+          <span class="section-tag">依研究內容與合作期程選擇</span>
         </div>
         <div class="paths-grid">
           ${renderPaths()}
@@ -590,8 +591,8 @@ const html = `<!doctype html>
 
       <div class="section">
         <div class="section-title">
-          <span>四、靜宜大學研發處 4 步簽約流程</span>
-          <span class="section-tag">校方用印簽約 · 行政透明可追溯</span>
+          <span>四、靜宜大學研發處簽約流程</span>
+          <span class="section-tag">正式校方簽約程序</span>
         </div>
         <div class="steps-row">
           ${renderSteps()}
@@ -599,7 +600,7 @@ const html = `<!doctype html>
       </div>
 
       <div class="compliance-box">
-        <div class="compliance-title">五、強制合規聲明與稅務免責（繁體中文為唯一正本）</div>
+        <div class="compliance-title">五、合作規範與相關法規說明（繁體中文為唯一正本）</div>
         <ul class="compliance-list">
           ${renderCompliance()}
         </ul>
@@ -611,12 +612,12 @@ const html = `<!doctype html>
     <div>
       <div class="contact-qr">
         <div class="contact-info">
-          <div class="contact-heading">技術初談與合作洽詢（免費免登入下載最新版簡章）</div>
-          <div><strong>聯絡窗口：</strong>許峰豪 助理教授 / PI（國立中興大學材料科學與工程學系博士）</div>
+          <div class="contact-heading">技術初談與合作洽詢（可直接線上閱覽或下載 PDF 簡章）</div>
+          <div><strong>聯絡窗口：</strong>許峰豪 助理教授 / 計畫主持人（國立中興大學材料科學與工程學系博士）</div>
           <div><strong>所屬單位：</strong>靜宜大學應用化學系 JA431 有機-無機儲能材料研究室</div>
           <div><strong>Email：</strong>${escapeHtml(compliance.contactEmail)} ｜ <strong>電話：</strong>${escapeHtml(compliance.contactPhone)}</div>
           <div><strong>國科會時程：</strong>${escapeHtml(compliance.nstcScheduleZh)}</div>
-          <div class="url-mono">掃碼直達合作專頁：${escapeHtml(compliance.qrTargetUrl)}</div>
+          <div class="url-mono">掃碼前往合作網頁：${escapeHtml(compliance.qrTargetUrl)}</div>
         </div>
         <div class="qr-wrap">
           ${qrSvg}
@@ -626,7 +627,7 @@ const html = `<!doctype html>
 
       <div class="page-foot">
         <span>靜宜大學應用化學系 JA431 有機-無機儲能材料研究室 · hsu0625@pu.edu.tw</span>
-        <span>Evergreen Edition · Page 2 / 2</span>
+        <span>產學合作簡章 · Page 2 / 2</span>
       </div>
     </div>
   </section>
