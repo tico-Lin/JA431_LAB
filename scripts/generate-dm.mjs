@@ -132,7 +132,7 @@ const html = `<!doctype html>
   .page {
     width: 210mm;
     height: 297mm;
-    padding: 13mm 15mm 12mm 15mm;
+    padding: 11mm 15mm 10mm 15mm;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -152,7 +152,7 @@ const html = `<!doctype html>
     background: #0f172a;
     color: #ffffff;
     border-radius: 6px;
-    padding: 15px 18px;
+    padding: 12px 17px;
     border-left: 5px solid #2563eb;
   }
   .hero-eyebrow {
@@ -162,26 +162,26 @@ const html = `<!doctype html>
     font-weight: 700;
   }
   .hero-title {
-    margin-top: 4px;
-    font-size: 16.5pt;
+    margin-top: 3px;
+    font-size: 16pt;
     font-weight: 800;
-    line-height: 1.28;
+    line-height: 1.25;
   }
   .hero-positioning {
-    margin-top: 6px;
-    font-size: 10pt;
+    margin-top: 5px;
+    font-size: 9.8pt;
     font-weight: 600;
     color: #f8fafc;
   }
   .hero-sub {
-    margin-top: 4px;
-    font-size: 8.5pt;
+    margin-top: 3px;
+    font-size: 8.3pt;
     color: #cbd5e1;
-    line-height: 1.48;
+    line-height: 1.44;
   }
 
   .section {
-    margin-top: 12px;
+    margin-top: 9px;
   }
   .section-title {
     font-size: 10.5pt;
@@ -238,11 +238,11 @@ const html = `<!doctype html>
 
   /* Instrument tables */
   .group-header {
-    margin-top: 9px;
+    margin-top: 7px;
     background: #f1f5f9;
     border-left: 3.5px solid #2563eb;
-    padding: 4px 8px;
-    font-size: 8.5pt;
+    padding: 3.5px 8px;
+    font-size: 8.4pt;
     font-weight: 700;
     color: #0f172a;
     display: flex;
@@ -255,30 +255,30 @@ const html = `<!doctype html>
   }
   .hw-table {
     margin-top: 0;
-    font-size: 7.9pt;
+    font-size: 7.8pt;
   }
   .hw-table th {
     background: #f8fafc;
     color: #334155;
     font-weight: 700;
-    padding: 4px 7px;
+    padding: 3.5px 7px;
   }
   .hw-table td {
-    padding: 4.5px 7px;
+    padding: 3.8px 7px;
   }
   .hw-name { width: 34%; font-weight: 700; color: #0f172a; }
   .hw-spec { width: 33%; color: #334155; }
   .hw-purpose { width: 33%; color: #334155; }
 
   .policy-bar {
-    margin-top: 10px;
+    margin-top: 8px;
     background: #eff6ff;
     border: 0.8px solid #bfdbfe;
     border-radius: 5px;
-    padding: 7px 10px;
-    font-size: 8.2pt;
+    padding: 6px 10px;
+    font-size: 8.1pt;
     color: #1e3a8a;
-    line-height: 1.45;
+    line-height: 1.42;
   }
 
   .footnote {

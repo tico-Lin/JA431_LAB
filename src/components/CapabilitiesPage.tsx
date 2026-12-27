@@ -45,75 +45,129 @@ export function CapabilitiesPage({ ja431, language, onNavigate }: CapabilitiesPa
 
       {/* Instrument Inventory Groups */}
       <div className="mt-10 space-y-10">
-        {ja431.hardwareTiers.map((group) => (
-          <section key={group.id} className="rounded-xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900/70">
-            <div className="flex flex-col gap-1 border-b border-slate-100 pb-4 sm:flex-row sm:items-baseline sm:justify-between dark:border-slate-800">
-              <div>
-                <h2 className="text-xl font-bold text-slate-950 dark:text-white">
-                  {isEn ? group.nameEn : group.nameZh}
-                </h2>
-                {isBilingual && (
-                  <p className="mt-0.5 text-xs font-medium text-slate-500 dark:text-slate-400">
-                    {group.nameEn}
-                  </p>
-                )}
+        {ja431.hardwareTiers.map((group) => {
+          const hasImages = group.items.some((hw) => Boolean(hw.image));
+
+          return (
+            <section key={group.id} className="rounded-xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900/70">
+              <div className="flex flex-col gap-1 border-b border-slate-100 pb-4 sm:flex-row sm:items-baseline sm:justify-between dark:border-slate-800">
+                <div>
+                  <h2 className="text-xl font-bold text-slate-950 dark:text-white">
+                    {isEn ? group.nameEn : group.nameZh}
+                  </h2>
+                  {isBilingual && (
+                    <p className="mt-0.5 text-xs font-medium text-slate-500 dark:text-slate-400">
+                      {group.nameEn}
+                    </p>
+                  )}
+                </div>
+                <span className="font-mono text-xs text-slate-500 dark:text-slate-400">
+                  {group.items.length} {isEn ? 'instruments' : '項儀器'}
+                </span>
               </div>
-              <span className="font-mono text-xs text-slate-500 dark:text-slate-400">
-                {group.items.length} {isEn ? 'instruments' : '項儀器'}
-              </span>
-            </div>
 
-            <p className="mt-3 text-sm text-slate-600 dark:text-slate-300">
-              {isEn ? group.descriptionEn : group.descriptionZh}
-            </p>
+              <p className="mt-3 text-sm text-slate-600 dark:text-slate-300">
+                {isEn ? group.descriptionEn : group.descriptionZh}
+              </p>
 
-            <div
-              tabIndex={0}
-              role="region"
-              aria-labelledby={`caption-${group.id}`}
-              className="table-wrapper mt-5"
-            >
-              <table className="w-full min-w-[600px] border-collapse text-left text-sm">
-                <caption id={`caption-${group.id}`} className="sr-only">
-                  {isEn ? group.nameEn : group.nameZh}
-                </caption>
-                <thead>
-                  <tr className="border-b border-slate-200 bg-slate-50 text-xs font-semibold text-slate-700 dark:border-slate-700 dark:bg-slate-800/80 dark:text-slate-200">
-                    <th scope="col" className="px-4 py-3">
-                      {isEn ? 'Instrument / Model' : '儀器名稱與型號'}
-                    </th>
-                    <th scope="col" className="px-4 py-3">
-                      {isEn ? 'Key Configuration / Modes' : '主要規格與量測模式'}
-                    </th>
-                    <th scope="col" className="px-4 py-3">
-                      {isEn ? 'Research Application' : '主要研究用途'}
-                    </th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-slate-200 dark:divide-slate-800">
+              {hasImages ? (
+                <div className="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
                   {group.items.map((hw) => (
-                    <tr key={hw.id} className="align-top hover:bg-slate-50/70 dark:hover:bg-slate-800/40">
-                      <th scope="row" className="px-4 py-3.5 font-semibold text-slate-900 dark:text-white">
-                        <div>{isEn ? hw.nameEn : hw.nameZh}</div>
+                    <article
+                      key={hw.id}
+                      className="flex flex-col rounded-xl border border-slate-200/90 bg-white p-4 transition-colors hover:border-slate-300 dark:border-slate-800 dark:bg-slate-900/90 dark:hover:border-slate-700"
+                    >
+                      {hw.image && (
+                        <div className="aspect-[4/3] w-full overflow-hidden rounded-lg border border-slate-200/80 bg-[#F8FAFC] dark:border-slate-700/60">
+                          <img
+                            src={`${import.meta.env.BASE_URL}${hw.image}`}
+                            alt={`${hw.nameZh} / ${hw.nameEn}`}
+                            loading="lazy"
+                            className="h-full w-full object-contain"
+                          />
+                        </div>
+                      )}
+                      <div className="mt-4 flex flex-1 flex-col">
+                        <h3 className="text-base font-bold leading-snug text-slate-900 dark:text-white">
+                          {isEn ? hw.nameEn : hw.nameZh}
+                        </h3>
                         {isBilingual && (
-                          <div className="mt-0.5 text-xs font-normal text-slate-500 dark:text-slate-400">
+                          <p className="mt-0.5 text-xs font-medium text-slate-500 dark:text-slate-400">
                             {hw.nameEn}
-                          </div>
+                          </p>
                         )}
-                      </th>
-                      <td className="px-4 py-3.5 text-slate-600 dark:text-slate-300">
-                        {isEn ? hw.specEn : hw.specZh}
-                      </td>
-                      <td className="px-4 py-3.5 text-slate-600 dark:text-slate-300">
-                        {isEn ? hw.purposeEn : hw.purposeZh}
-                      </td>
-                    </tr>
+                        <dl className="mt-3 space-y-2 border-t border-slate-100 pt-3 text-sm dark:border-slate-800">
+                          <div>
+                            <dt className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+                              {isEn ? 'Configuration / Modes' : '主要規格與量測模式'}
+                            </dt>
+                            <dd className="mt-0.5 leading-relaxed text-slate-700 dark:text-slate-300">
+                              {isEn ? hw.specEn : hw.specZh}
+                            </dd>
+                          </div>
+                          <div>
+                            <dt className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+                              {isEn ? 'Research Application' : '主要研究用途'}
+                            </dt>
+                            <dd className="mt-0.5 leading-relaxed text-slate-600 dark:text-slate-300">
+                              {isEn ? hw.purposeEn : hw.purposeZh}
+                            </dd>
+                          </div>
+                        </dl>
+                      </div>
+                    </article>
                   ))}
-                </tbody>
-              </table>
-            </div>
-          </section>
-        ))}
+                </div>
+              ) : (
+                <div
+                  tabIndex={0}
+                  role="region"
+                  aria-labelledby={`caption-${group.id}`}
+                  className="table-wrapper mt-5"
+                >
+                  <table className="w-full min-w-[600px] border-collapse text-left text-sm">
+                    <caption id={`caption-${group.id}`} className="sr-only">
+                      {isEn ? group.nameEn : group.nameZh}
+                    </caption>
+                    <thead>
+                      <tr className="border-b border-slate-200 bg-slate-50 text-xs font-semibold text-slate-700 dark:border-slate-700 dark:bg-slate-800/80 dark:text-slate-200">
+                        <th scope="col" className="px-4 py-3">
+                          {isEn ? 'Instrument / Model' : '儀器名稱與型號'}
+                        </th>
+                        <th scope="col" className="px-4 py-3">
+                          {isEn ? 'Key Configuration / Modes' : '主要規格與量測模式'}
+                        </th>
+                        <th scope="col" className="px-4 py-3">
+                          {isEn ? 'Research Application' : '主要研究用途'}
+                        </th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-slate-200 dark:divide-slate-800">
+                      {group.items.map((hw) => (
+                        <tr key={hw.id} className="align-top hover:bg-slate-50/70 dark:hover:bg-slate-800/40">
+                          <th scope="row" className="px-4 py-3.5 font-semibold text-slate-900 dark:text-white">
+                            <div>{isEn ? hw.nameEn : hw.nameZh}</div>
+                            {isBilingual && (
+                              <div className="mt-0.5 text-xs font-normal text-slate-500 dark:text-slate-400">
+                                {hw.nameEn}
+                              </div>
+                            )}
+                          </th>
+                          <td className="px-4 py-3.5 text-slate-600 dark:text-slate-300">
+                            {isEn ? hw.specEn : hw.specZh}
+                          </td>
+                          <td className="px-4 py-3.5 text-slate-600 dark:text-slate-300">
+                            {isEn ? hw.purposeEn : hw.purposeZh}
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+            </section>
+          );
+        })}
       </div>
 
       {/* Fee policy bar */}

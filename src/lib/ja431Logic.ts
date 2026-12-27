@@ -98,6 +98,7 @@ export interface HardwareItem {
   specEn: string;
   purposeZh: string;
   purposeEn: string;
+  image?: string;
 }
 
 export interface HardwareTier {
@@ -360,6 +361,7 @@ export function buildFusedJa431Data(raw: Record<string, any>): FusedJa431Data {
       specEn: String(item.specEn ?? item.specZh ?? ''),
       purposeZh: String(item.purposeZh ?? ''),
       purposeEn: String(item.purposeEn ?? item.purposeZh ?? ''),
+      ...(item.image ? { image: String(item.image) } : {}),
     })),
   }));
 

@@ -26,7 +26,8 @@ const ja431 = buildFusedJa431Data(rawJa431);
 test('buildFusedJa431Data loads cleaned instrument inventory and outputs with zero toxic strings', () => {
   assert.equal(ja431.labCode, 'JA431');
   assert.equal(ja431.hardwareTiers.length, 2);
-  assert.equal(ja431.hardwareTiers[0].items.length, 4);
+  assert.equal(ja431.hardwareTiers[0].items.length, 5);
+  assert.ok(ja431.hardwareTiers[0].items.every((item) => item.image?.startsWith('images/instruments/')));
   assert.equal(ja431.hardwareTiers[1].items.length, 6);
   assert.equal(ja431.researchFocus.length, 3);
   assert.equal(ja431.outputs.publications.length, 14);

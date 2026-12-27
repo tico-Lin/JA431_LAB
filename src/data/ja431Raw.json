@@ -1215,7 +1215,8 @@
           "specZh": "支援 CV、GCD、EIS、LSV、CA 等測試與阻抗機理分析",
           "specEn": "Supports CV, GCD, EIS, LSV, CA, and impedance mechanism analysis",
           "purposeZh": "電化學行為、介面阻抗與失效機理診斷",
-          "purposeEn": "Electrochemical behavior, interfacial impedance, and degradation diagnosis"
+          "purposeEn": "Electrochemical behavior, interfacial impedance, and degradation diagnosis",
+          "image": "images/instruments/hw-sp50e.webp"
         },
         {
           "id": "hw-furnace",
@@ -1224,7 +1225,8 @@
           "specZh": "一般空氣氣氛高溫鍛燒與退火熱處理（無氣氛控制）",
           "specEn": "Air-atmosphere calcination and thermal annealing (ambient air only)",
           "purposeZh": "結晶相調控、缺陷工程與熱穩定性處理",
-          "purposeEn": "Phase tuning, defect engineering, and thermal treatment"
+          "purposeEn": "Phase tuning, defect engineering, and thermal treatment",
+          "image": "images/instruments/hw-furnace.webp"
         },
         {
           "id": "hw-vacuum-oven",
@@ -1233,16 +1235,28 @@
           "specZh": "電極極片與粉體低溫減壓除濕乾燥",
           "specEn": "Low-temperature reduced-pressure drying for powders and electrodes",
           "purposeZh": "去除殘留溶劑與水分，降低電化學測試干擾",
-          "purposeEn": "Residual solvent and moisture removal prior to electrochemical evaluation"
+          "purposeEn": "Residual solvent and moisture removal prior to electrochemical evaluation",
+          "image": "images/instruments/hw-vacuum-oven.webp"
         },
         {
           "id": "hw-degasser",
-          "nameZh": "脫泡機",
-          "nameEn": "Planetary Centrifugal Mixer / Degasser",
+          "nameZh": "THINKY AR-100 脫泡機",
+          "nameEn": "THINKY AR-100 Planetary Centrifugal Mixer / Degasser",
           "specZh": "電極漿料均質混練與氣泡去除",
           "specEn": "Homogeneous electrode slurry mixing and degassing",
           "purposeZh": "漿料分散均勻性初篩與塗佈前製備",
-          "purposeEn": "Slurry dispersion screening and pre-coating preparation"
+          "purposeEn": "Slurry dispersion screening and pre-coating preparation",
+          "image": "images/instruments/hw-thinky-ar100.webp"
+        },
+        {
+          "id": "hw-di-water",
+          "nameZh": "mP Astacus² AL 超純水製造機",
+          "nameEn": "mP Astacus² AL Ultrapure Water System",
+          "specZh": "18.2 MΩ·cm 超純水（水系電解液配製與電極前處理清洗用）",
+          "specEn": "18.2 MΩ·cm ultrapure water for aqueous electrolyte preparation and electrode rinsing",
+          "purposeZh": "水系電解液配製與電極前處理清洗",
+          "purposeEn": "Aqueous electrolyte preparation and electrode rinsing",
+          "image": "images/instruments/hw-di-water.webp"
         }
       ]
     },
