@@ -20,3 +20,8 @@ npm-debug.log*
 Thumbs.db
 Desktop.ini
 *~
+
+# Secrets & keys
+*.key
+*.pem
+credentials*.json
